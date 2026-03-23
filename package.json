@@ -1,0 +1,28 @@
+{
+  "name": "payroll-app-pro",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/native": "^6.1.7",
+    "@react-navigation/native-stack": "^6.9.12",
+    "expo": "^55.0.8",
+    "expo-image": "~55.0.6",
+    "expo-image-picker": "~55.0.13",
+    "nativewind": "^4.2.3",
+    "react": "^19.2.0",
+    "react-native": "^0.83.2",
+    "tailwindcss": "^3.4.19",
+    "uuid": "^9.0.1",
+    "zustand": "^4.5.7"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "@types/uuid": "^10.0.0",
+    "typescript": "~5.9.2"
+  }
+}
